@@ -297,11 +297,8 @@ pip install tensorflow
 6. **Class Imbalance Handling:** focal loss, SMOTE oversampling
 7. **Hyperparameter Optimization:** systematic grid/Bayesian search
 
-## License & Contact
-
-*Add your license and contact information here.*
-
 ---
 
 **Last Updated:** February 2026  
 **Author:** Research Team - Semiconductor Defect Classification Project
+
